@@ -4,7 +4,7 @@
 
 package:
   name: r-udpipe
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 76e949c8926d4e320be50dbde5334c8f97ffdedcfd4891c5710df257863d3bd0
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
